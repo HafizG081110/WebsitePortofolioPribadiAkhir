@@ -1,0 +1,260 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: 'DM Sans', sans-serif;
+    background: #f6f2e8;
+    min-height: 100vh;
+}
+
+body::before {
+    content: "";
+    position: fixed;
+    inset: 0;
+    background-size: 6px 6px;
+    pointer-events: none;
+    z-index: -1;
+
+}
+
+
+
+.hero {
+    min-height: 100vh;
+    padding: 5% 3.7%;
+    display: grid;
+    grid-template-columns: 1.65fr 0.85fr;
+    gap: 5%;
+    align-items: center;
+    
+}
+
+
+
+.hero-content {
+    max-width: 900px;
+}
+
+
+h1 {
+    font-family: 'Playfair Display', serif;
+    font-size: clamp(65px, 9.2vw, 160px);
+    font-weight: 400;
+    line-height: 0.95;
+    letter-spacing: -5px;
+    margin-bottom: 45px;
+    
+}
+
+.deskripsi {
+    font-size: clamp(17px, 1.6vw, 26px);
+    line-height: 1.7;
+    color: #68635c;
+    max-width: 850px;
+}
+
+.deskripsi strong {
+    color: #1a1511;
+    font-weight: 600;
+}
+
+
+.buttons {
+    display: flex;
+    align-items: center;
+    gap: 18px;
+    margin-top: 55px;
+    flex-wrap: wrap;
+}
+
+.buttons a {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 18px;
+    padding: 20px 32px;
+    border-radius: 50px;
+    text-decoration: none;
+    font-size: 20px;
+    transition: 0.3s;
+}
+
+.btn-primary {
+    background: #201711;
+    color: #fff;
+}
+
+.btn-primary:hover {
+    background: #d64f32;
+    transform: translateY(-4px);
+}
+
+.btn-secondary {
+    border: 1px solid #d2cabe;
+    color: #201711;
+    background: transparent;
+}
+
+.btn-secondary:hover {
+    background: #e7e0d3;
+    transform: translateY(-4px);
+}
+
+
+
+.profile-card {
+    background: #f8f4e9;
+    border: 1px solid #d6cfc2;
+    border-radius: 35px;
+    padding: 32px;
+    box-shadow: 12px 12px 0 #211810;
+    width: 100%;
+    max-width: 510px;
+    justify-self: end;
+}
+
+/* PHOTO */
+
+.photo {
+    width: 100%;
+    height: 420px;
+    overflow: hidden;
+    border-radius: 22px;
+    margin-bottom: 32px;
+}
+
+.photo img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center;
+    transition: 0.5s;
+}
+
+.photo img:hover {
+    transform: scale(1.04);
+}
+
+/* INFO */
+
+.profile-info {
+    display: flex;
+    flex-direction: column;
+    gap: 22px;
+}
+
+.info-item {
+    display: flex;
+    align-items: flex-start;
+    gap: 20px;
+}
+
+.icon {
+    color: #cf4f30;
+    font-size: 21px;
+    width: 22px;
+    padding-top: 3px;
+}
+
+.label {
+    font-size: 12px;
+    letter-spacing: 4px;
+    color: #999184;
+}
+
+.info-item p {
+    font-size: 19px;
+    margin-top: 5px;
+    color: #211810;
+}
+
+.info-item a {
+    color: inherit;
+    text-decoration: none;
+}
+
+.info-item a:hover {
+    color: #cf4f30;
+}
+
+.Skill {
+    width: 300px;
+    height: 150px;
+    background: #57a862;
+    border-radius: 20px;
+}
+    
+
+
+.Skill a {
+    font-size: 20px;
+    margin-top: 5px;
+    color: #211810;
+    font-family: 'Arial' ;
+    margin: auto;
+}
+.skills-grid {
+ display: grid;
+ grid-template-columns: repeat(3, 1fr);
+ gap: 32px 28px;
+ text-align: left;
+}
+.skill-item {
+ padding: 8px 4px;
+ transition: transform 0.25s ease;
+}
+.skill-item img {
+ width: 52px;
+ height: 52px;
+ margin-bottom: 14px;
+ border-radius: 12px;
+}
+.skill-item p {
+ color: #94a3b8;
+ font-size: 14px;
+ line-height: 1.6;
+} 
+
+.cert-grid {
+ display: flex;
+ flex-wrap: wrap;
+ justify-content: center;
+ gap: 24px;
+}
+.cert-card {
+ width: 210px;
+ padding: 14px;
+ background-color: rgba(13, 20, 36, 0.75);
+ backdrop-filter: blur(8px);
+ border: 1px solid rgba(255, 255, 255, 0.12);
+ border-radius: 14px;
+ text-align: center;
+ transition: transform 0.25s ease, border-color 0.25s ease;
+}
+.cert-card:hover {
+ transform: translateY(-6px);
+ border-color: rgba(255, 255, 255, 0.3);
+}
+.cert-card img {
+ width: 100%;
+ height: 140px;
+ object-fit: cover;
+ border-radius: 8px;
+ margin-bottom: 12px;
+}
+.cert-card p {
+ font-size: 13px;
+ font-weight: 500;
+ color: #ffffff;
+}
+.skill-item:hover {
+ transform: translateY(-4px);
+}
